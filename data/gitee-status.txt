@@ -1,30 +1,11 @@
-exit_code=1
-time=2026-12-01T11:11:25Z
+exit_code=0
+time=2026-12-02T17:46:33Z
 user_present=yes
 token_present=yes
 --- output ---
-    release = recreate_release(owner, repo, token, tag)
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/cn-tv-epg/cn-tv-epg/scripts/publish_gitee.py", line 83, in recreate_release
-    _request(
-  File "/home/runner/work/cn-tv-epg/cn-tv-epg/scripts/publish_gitee.py", line 47, in _request
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
-    response = self._open(req, data)
-               ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1360, in do_open
-    raise URLError(err)
-urllib.error.URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+已删除旧发行版 id=1386195
+发行版 tag=data id=1399046
+  已上传 epg.xml (976,593 字节)
+    https://gitee.com/janpin/cn-tv-epg/releases/download/data/epg.xml
+  已上传 epg.json (959,964 字节)
+    https://gitee.com/janpin/cn-tv-epg/releases/download/data/epg.json
