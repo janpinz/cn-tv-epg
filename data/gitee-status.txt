@@ -1,11 +1,11 @@
 exit_code=0
-time=2026-12-19T01:35:03Z
+time=2026-12-20T01:20:27Z
 user_present=yes
 token_present=yes
 --- output ---
-已删除旧发行版 id=1471108
-发行版 tag=data id=1476827
-  已上传 epg.xml (990,586 字节)
+已删除旧发行版 id=1476827
+发行版 tag=data id=1481893
+  已上传 epg.xml (966,389 字节)
     https://gitee.com/janpin/cn-tv-epg/releases/download/data/epg.xml
-  已上传 epg.json (972,360 字节)
+  已上传 epg.json (951,643 字节)
     https://gitee.com/janpin/cn-tv-epg/releases/download/data/epg.json
